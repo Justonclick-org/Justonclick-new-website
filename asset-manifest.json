@@ -1,9 +1,10 @@
 {
   "files": {
     "main.css": "/static/css/main.5ffb090e.css",
-    "main.js": "/static/js/main.ddd561b4.js",
+    "main.js": "/static/js/main.c355c6ef.js",
     "static/js/453.2bb32486.chunk.js": "/static/js/453.2bb32486.chunk.js",
     "static/media/about-hero.jpg": "/static/media/about-hero.fee0deba1630411bdd26.jpg",
+    "static/media/deva-bio-site.jpg": "/static/media/deva-bio-site.cd3b470c9326294d0fc4.jpg",
     "static/media/astra-dental-logo.png": "/static/media/astra-dental-logo.a93910d2e9f26ff41cf5.png",
     "static/media/hrms-home.jpg": "/static/media/hrms-home.4130c67110eeb42713d5.jpg",
     "static/media/astra-dental-site.jpg": "/static/media/astra-dental-site.2872f4e8ffcce745f50f.jpg",
@@ -21,12 +22,13 @@
     "static/media/lcs-logo.svg": "/static/media/lcs-logo.e4ee168a65939674c644e67ee20e05ad.svg",
     "static/media/hrms-logo.svg": "/static/media/hrms-logo.9b0fa950bf9027922e34c6b9f3981535.svg",
     "index.html": "/index.html",
+    "static/media/deva-bio-logo.svg": "/static/media/deva-bio-logo.f2224a944edd507f87618d05c0d5df36.svg",
     "main.5ffb090e.css.map": "/static/css/main.5ffb090e.css.map",
-    "main.ddd561b4.js.map": "/static/js/main.ddd561b4.js.map",
+    "main.c355c6ef.js.map": "/static/js/main.c355c6ef.js.map",
     "453.2bb32486.chunk.js.map": "/static/js/453.2bb32486.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.5ffb090e.css",
-    "static/js/main.ddd561b4.js"
+    "static/js/main.c355c6ef.js"
   ]
 }
