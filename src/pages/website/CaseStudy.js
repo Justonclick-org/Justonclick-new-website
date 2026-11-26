@@ -20,6 +20,7 @@ import {
   CheckCircle2,
   Globe,
   FileText,
+  Leaf,
 } from "lucide-react";
 import Seo from "../../components/Seo";
 import TrackedLink from "../../components/TrackedLink";
@@ -181,6 +182,54 @@ const CASES = [
       "A clear route for existing customers to the client login",
     ],
     quote: TESTIMONIALS.find((c) => c.id === "local-credit-solutions")?.testimonial,
+  },
+  {
+    id: "deva-bio-engineering",
+    num: "04",
+    title: "Deva Bio Engineering",
+    tag: "Client project",
+    accent: "orange",
+    reveal: "joc-rv-left",
+    icon: Leaf,
+    background:
+      "Deva Bio Engineering Private Limited — a renewable energy company in Beed, Maharashtra, promoted by Devidas Sanap, developing compressed biogas (CBG) and biogas plants.",
+    meta: [
+      {
+        icon: Building2,
+        label: "Industry",
+        value: "Renewable Energy — Biogas & CBG Engineering",
+      },
+      {
+        icon: Globe,
+        label: "Live Link",
+        value: "https://devabioengineering.in/",
+        href: "https://devabioengineering.in/",
+      },
+    ],
+    problem:
+      "Industrial and agricultural biogas projects involve complex technical specifications, feedstock planning, and regulatory expectations. Deva Bio Engineering needed a credible digital presence to present its compressed biogas (CBG) capabilities, document its flagship 5 TPD Shivni, Beed project transparently, and make it easy for prospective partners and clients to start a project conversation.",
+    objectives: [
+      "Present CBG and biogas engineering solutions clearly across feedstock, upgrading, and digestate",
+      "Showcase the proposed 5 TPD Compressed Biogas project at Shivni, Beed with accurate design metrics",
+      "Provide dedicated pages for solutions, technology, industries, sustainability, and projects",
+      "Enable direct project enquiries via contact forms and WhatsApp",
+    ],
+    architecture:
+      "A multi-page React website with dedicated routes for every CBG solution, technology overview, industry applications, sustainability, and the flagship 5 TPD project profile — paired with direct WhatsApp and contact enquiry flows.",
+    stack: ["React", "React Router", "Responsive design system", "WhatsApp enquiry", "SEO metadata"],
+    screenshot: CLIENTS.find((c) => c.id === "deva-bio-engineering").screenshot,
+    process: ["Domain & technical discovery", "Information architecture", "Build & SEO", "Launch"],
+    processNote:
+      "Engineering figures and project status were structured transparently so partners and stakeholders see exact design values and current focus areas.",
+    challenges:
+      "Translating technical biogas engineering workflows — from Napier grass and multi-feedstock digestion to gas upgrading and organic manure — into an accessible, fast-loading website.",
+    results: [
+      "Live production website at devabioengineering.in, serving as the company's primary web presence",
+      "Dedicated pages for 9 biogas & CBG solutions plus the flagship 5 TPD project profile",
+      "Direct project enquiry channels via contact form and WhatsApp",
+      "Responsive experience across desktop, tablet, and mobile",
+    ],
+    quote: TESTIMONIALS.find((c) => c.id === "deva-bio-engineering")?.testimonial,
   },
 ];
 

@@ -2,6 +2,8 @@ import astraLogo from "../../components/assets/clients/astra-dental-logo.png";
 import astraSite from "../../components/assets/clients/astra-dental-site.jpg";
 import lcsLogo from "../../components/assets/clients/lcs-logo.svg";
 import lcsSite from "../../components/assets/clients/lcs-site.jpg";
+import devaBioLogo from "../../components/assets/clients/deva-bio-logo.svg";
+import devaBioSite from "../../components/assets/clients/deva-bio-site.jpg";
 
 /**
  * Delivered client projects. A testimonial is shown only when `approved` is true, i.e. the
@@ -46,6 +48,26 @@ export const CLIENTS = [
       author: "Santosh",
       role: "Founder",
       approved: true,
+    },
+  },
+  {
+    id: "deva-bio-engineering",
+    name: "Deva Bio Engineering",
+    logo: devaBioLogo,
+    logoSize: [64, 64],
+    screenshot: devaBioSite,
+    url: "https://devabioengineering.in/",
+    domain: "devabioengineering.in",
+    industry: "Renewable Energy — Biogas & CBG Engineering",
+    summary:
+      "Website for a compressed biogas (CBG) and biogas plant engineering company in Beed, Maharashtra — solutions, 5 TPD flagship project profile, and direct project enquiry.",
+    outcome:
+      "Clear presentation of CBG engineering capabilities and flagship 5 TPD project with direct project enquiry",
+    testimonial: {
+      quote: "",
+      author: "Devidas Sanap",
+      role: "Founder",
+      approved: false,
     },
   },
 ];
