@@ -161,6 +161,8 @@ function Contact() {
                     <select id="contact-interest" name="interest" value={form.interest} onChange={update}>
                       <option value="">Select a service or product</option>
                       <option>Justonclick HRMS & Payroll</option>
+                      <option>Justonclick Sprintelora (Projects & Work)</option>
+                      <option>Justonclick Docelora (Knowledge)</option>
                       {SERVICES.map((s) => (
                         <option key={s.id}>{s.title}</option>
                       ))}

@@ -5,19 +5,28 @@ import {
   ArrowRight,
   BarChart3,
   Boxes,
+  Bell,
   Building2,
   CalendarCheck,
   ClipboardList,
   Cpu,
   ExternalLink,
   FileSpreadsheet,
+  FileText,
+  FolderKanban,
+  History,
   HelpCircle,
+  KanbanSquare,
+  LayoutDashboard,
+  ListChecks,
   Image as ImageIcon,
   Lock,
   Plug,
   Rocket,
+  Search,
   Send,
   ShoppingCart,
+  ShieldCheck,
   Sparkles,
   Target,
   Truck,
@@ -32,6 +41,8 @@ import { useScrollReveal } from "../../hooks/useScrollReveal";
 import { useLeadFormTracking } from "../../hooks/useLeadFormTracking";
 import { CONTACT } from "../../utils/constants";
 import hrmsShot from "../../components/assets/products/hrms-home.jpg";
+import sprinteloraShot from "../../components/assets/products/sprintelora-signin.jpg";
+import doceloraShot from "../../components/assets/products/docelora-signin.jpg";
 import "./Products.css";
 import "./Pages.css";
 
@@ -45,7 +56,10 @@ const HRMS = {
   summary:
     "Automate hiring, attendance, leave, payroll, and compliance in a single, secure platform your HR team will actually enjoy using.",
   url: "https://hrms.justonclick.in/",
+  status: "In production",
+  operatingSystem: "Web, Android",
   screenshot: hrmsShot,
+  shotLabel: "home page",
   cta: "Open HRMS App",
   modules: [
     {
@@ -141,16 +155,232 @@ const HRMS = {
   ],
 };
 
-const HRMS_JSONLD = {
+const SPRINTELORA = {
+  id: "sprintelora",
+  tone: "orange",
+  name: "Justonclick Sprintelora",
+  shortName: "Sprintelora",
+  tagline: "Every project, sprint and task, in one place.",
+  summary:
+    "Project and work management for teams that already run on Justonclick: plan sprints from a ranked backlog, track every work item on a live board, and sign in with the same account you use for HRMS.",
+  url: "https://sprintelora.justonclick.in/",
+  status: "Live · HRMS sign-in",
+  operatingSystem: "Web",
+  screenshot: sprinteloraShot,
+  shotLabel: "sign-in page",
+  cta: "Open Sprintelora",
+  modules: [
+    {
+      icon: LayoutDashboard,
+      title: "Your Work",
+      text: "A personal home with items assigned to you, in progress, due this week and overdue, plus the projects you belong to.",
+    },
+    {
+      icon: FolderKanban,
+      title: "Scrum & Kanban Projects",
+      text: "Create Scrum or Kanban projects with a short key, keep them private to members or open to everyone allowed to use Sprintelora.",
+    },
+    {
+      icon: ListChecks,
+      title: "Backlog & Sprint Planning",
+      text: "Active and planned sprints above a ranked backlog; drag items to rank or plan them, then start and complete sprints.",
+    },
+    {
+      icon: KanbanSquare,
+      title: "Live Board",
+      text: "Drag work between statuses, and filter the board by search, person, label or only your own items.",
+    },
+    {
+      icon: ClipboardList,
+      title: "Work Items & Epics",
+      text: "Summary, description, subtasks, assignee, priority, epic, sprint, labels, due date and estimate, with comments and full history.",
+    },
+    {
+      icon: Bell,
+      title: "Notifications & Mentions",
+      text: "An in-app bell plus emails for assignments, @mentions, new projects and due dates; watch any item to follow it.",
+    },
+    {
+      icon: Search,
+      title: "Search & Quick Create",
+      text: "Find anything from the top bar (Ctrl+K) and create items from anywhere; forms open in a side panel that won't lose your changes.",
+    },
+    {
+      icon: Users,
+      title: "Members & Project Roles",
+      text: "Project Admin, Member and Viewer roles in each project; Org Admins see every project and can take one over.",
+    },
+    {
+      icon: ShieldCheck,
+      title: "Access from HRMS",
+      text: "The Org Admin decides in HRMS Users & Access who may use Sprintelora and who may create projects.",
+    },
+  ],
+  roles: [
+    "Org Admin: switches access on and sees every project",
+    "Project Admin: settings, members and sprints",
+    "Member: creates and works on items",
+    "Viewer: follows progress, read-only",
+  ],
+  integrations: [
+    "One sign-in with your Justonclick HRMS account",
+    "People and access managed in HRMS Users & Access",
+    "Email notifications for assignments, mentions and due dates",
+  ],
+  benefits: [
+    "Sprints, backlog and board in one place instead of spreadsheets and chat threads",
+    "Everyone sees what they own, what's due this week and what's overdue",
+    "No separate user list to maintain: your HRMS team is already there",
+    "Works in the browser on desktop and at phone width",
+  ],
+  bestFor: [
+    "Teams already using Justonclick HRMS & Payroll",
+    "Software, marketing and operations teams running sprints or Kanban",
+    "Organizations that want project access tied to their HR records",
+  ],
+  security:
+    "Each organization's data is kept separate. Private projects and their boards are visible to members only, roles are set per project, and the Org Admin controls in HRMS who may use Sprintelora at all.",
+  faqs: [
+    {
+      q: "Do we need a separate account?",
+      a: "No. Sprintelora uses the same company code and sign-in as Justonclick HRMS & Payroll.",
+    },
+    {
+      q: "Does it support Scrum and Kanban?",
+      a: "Yes. Each project is created as Scrum (backlog and sprints) or Kanban (a continuous board).",
+    },
+    {
+      q: "How is it switched on for our organization?",
+      a: "Sprintelora is added to your organization's plan, then your Org Admin chooses who may use it and who may create projects.",
+    },
+    {
+      q: "Is there a mobile app?",
+      a: "Sprintelora runs in the browser and works at phone width today. A dedicated mobile app is planned after the web product.",
+    },
+  ],
+};
+
+const DOCELORA = {
+  id: "docelora",
+  tone: "blue",
+  name: "Justonclick Docelora",
+  shortName: "Docelora",
+  tagline: "Your organization's knowledge, in one place.",
+  summary:
+    "A knowledge base for policies, guides, how-tos and team notes, organised in spaces, with every change kept as a version and the same sign-in as your HRMS account.",
+  url: "https://docelora.justonclick.in/",
+  status: "Live · HRMS sign-in",
+  operatingSystem: "Web",
+  screenshot: doceloraShot,
+  shotLabel: "sign-in page",
+  cta: "Open Docelora",
+  modules: [
+    {
+      icon: Building2,
+      title: "Spaces & Page Tree",
+      text: "Spaces for each team or topic, with a page tree you expand, reorder and move by dragging, and a space overview.",
+    },
+    {
+      icon: FileText,
+      title: "Rich Editor & Templates",
+      text: "A full-width editor with a \"/\" block menu, @mentions, autosave and built-in or space templates for new pages.",
+    },
+    {
+      icon: History,
+      title: "Versions & Publishing",
+      text: "Publish with a note and notify watchers; view, compare and restore any earlier version of a page.",
+    },
+    {
+      icon: ListChecks,
+      title: "Read & Accept",
+      text: "Ask everyone, chosen people or departments to read and accept a page, with due dates, reminders and a CSV of who has accepted.",
+    },
+    {
+      icon: HelpCircle,
+      title: "Comments & Inline Comments",
+      text: "Comment under a page or on selected text, reply, mention colleagues, and resolve or reopen threads.",
+    },
+    {
+      icon: Search,
+      title: "Search, Labels & Status",
+      text: "Search with highlights and filters for space, author and date; organise pages with labels and a status.",
+    },
+    {
+      icon: ImageIcon,
+      title: "Images, Files & Export",
+      text: "Add images and file attachments to pages, and export a published page to PDF or Word.",
+    },
+    {
+      icon: Lock,
+      title: "Restrictions & Departments",
+      text: "Limit who can view or edit a page to people and HRMS departments, or give a whole department a role in a space.",
+    },
+    {
+      icon: Bell,
+      title: "Notifications & Watching",
+      text: "A bell with Direct and Watching tabs, email alerts, and watch a page or a whole space to stay informed.",
+    },
+  ],
+  roles: [
+    "Org Admin: switches access on and sees every space",
+    "Space Admin: members, settings, templates and archive",
+    "Editor: writes and publishes pages",
+    "Commenter: reads and comments",
+    "Reader: reads published pages",
+  ],
+  integrations: [
+    "One sign-in with your Justonclick HRMS account",
+    "HRMS departments for page restrictions and space roles",
+    "Export to PDF and Word",
+    "Email notifications and read-and-accept requests",
+  ],
+  benefits: [
+    "Policies and handbooks in one place, with the current version always clear",
+    "Proof of who has read and accepted a policy, ready to export",
+    "Page-level restrictions keep sensitive pages to the right people",
+    "No separate user list: your HRMS team and departments are already there",
+  ],
+  bestFor: [
+    "HR teams publishing policies and handbooks",
+    "Teams documenting processes, how-tos and onboarding guides",
+    "Organizations already using Justonclick HRMS & Payroll",
+  ],
+  security:
+    "Each organization's data is kept separate. Spaces can be limited to members, pages can be restricted to people or departments, and attached files are served only to people who are allowed to read the page.",
+  faqs: [
+    {
+      q: "Do we need a separate account?",
+      a: "No. Docelora uses the same company code and sign-in as Justonclick HRMS & Payroll.",
+    },
+    {
+      q: "Can we see who has read a policy?",
+      a: "Yes. Read & Accept asks people to accept a page and tracks who has and hasn't, with reminders and a CSV export.",
+    },
+    {
+      q: "Can we restore an older version of a page?",
+      a: "Yes. Every edit, publish and restore is kept in the page history, and you can compare two versions or restore one.",
+    },
+    {
+      q: "How is it switched on for our organization?",
+      a: "Docelora is added to your organization's plan, then your Org Admin chooses who may use it and who may create spaces.",
+    },
+  ],
+};
+
+export const PRODUCTS = [HRMS, SPRINTELORA, DOCELORA];
+
+const PRODUCTS_JSONLD = {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  name: HRMS.name,
-  description: HRMS.summary,
-  url: HRMS.url,
-  applicationCategory: "BusinessApplication",
-  operatingSystem: "Web, Android",
-  featureList: HRMS.modules.map((m) => m.title),
-  publisher: { "@id": "https://justonclick.in/#organization" },
+  "@graph": PRODUCTS.map((p) => ({
+    "@type": "SoftwareApplication",
+    name: p.name,
+    description: p.summary,
+    url: p.url,
+    applicationCategory: "BusinessApplication",
+    operatingSystem: p.operatingSystem,
+    featureList: p.modules.map((m) => m.title),
+    publisher: { "@id": "https://justonclick.in/#organization" },
+  })),
 };
 
 export const ROADMAP = [
@@ -295,7 +525,7 @@ function ProductBlock({ p }) {
           <span className="joc-bubble" />
           <span className="joc-bubble joc-bubble-bl joc-bubble-orange" />
           <span className="jocproducts-banner-tag">
-            <Sparkles size={13} /> In production
+            <Sparkles size={13} /> {p.status}
           </span>
           <h2 className="mt-3">{p.name}</h2>
           <h3 style={{ fontSize: "1.1rem", fontWeight: 700 }}>{p.tagline}</h3>
@@ -329,9 +559,9 @@ function ProductBlock({ p }) {
 
         <h3 className="jocproducts-subheading joc-reveal joc-rv-drop">Screenshots</h3>
         <figure className="jocproducts-shot joc-reveal joc-rv-zoom">
-          <img src={p.screenshot} alt={`${p.name} home page`} width={1440} height={900} loading="lazy" />
+          <img src={p.screenshot} alt={`${p.name} ${p.shotLabel}`} width={1440} height={900} loading="lazy" />
           <figcaption>
-            <ImageIcon size={15} /> {p.name} — live at{" "}
+            <ImageIcon size={15} /> {p.name} {p.shotLabel} — live at{" "}
             <a href={p.url} target="_blank" rel="noreferrer">
               {p.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}
             </a>
@@ -465,10 +695,10 @@ function Products() {
   return (
     <main className="jocproducts-wrap">
       <Seo
-        title="HRMS & Payroll Software for Indian Businesses | Justonclick HRMS"
-        description="Justonclick HRMS & Payroll: geo-fenced attendance with face verification, leave, payroll with PF, ESI, professional tax and TDS, recruitment and employee self-service on web and Android."
+        title="Products: HRMS & Payroll, Sprintelora & Docelora | Justonclick"
+        description="Justonclick products: HRMS & Payroll with attendance, leave, payroll and statutory compliance; Sprintelora for projects, sprints and tasks; Docelora for policies, guides and team knowledge. One sign-in."
         path="/products"
-        jsonLd={HRMS_JSONLD}
+        jsonLd={PRODUCTS_JSONLD}
       />
       {/* 5.1 Hero */}
       <section className="jocpage-hero">
@@ -477,12 +707,13 @@ function Products() {
           <div className="jocpage-hero-inner">
             <span className="jocpage-eyebrow joc-reveal joc-rv-drop">Our Products</span>
             <h1 className="jocpage-title joc-reveal joc-rv-blur" style={delay(1)}>
-              <span>HRMS & payroll software we build, run, and stand behind.</span>
+              <span>Business software we build, run, and stand behind.</span>
             </h1>
             <p className="jocpage-text joc-reveal joc-rv-left" style={delay(2)}>
               Alongside our services work, Justonclick designs, builds, and personally operates its
-              own production software. Below is full detail on our flagship platform — what it does,
-              who it's built for, and how to get started.
+              own production software: HRMS & Payroll, plus Sprintelora for project work and Docelora
+              for team knowledge, all on one sign-in. Below is full detail on each product — what it
+              does, who it's built for, and how to get started.
             </p>
             <div className="jocpage-actions joc-reveal joc-rv-zoom" style={delay(3)}>
               <TrackedLink
@@ -499,7 +730,25 @@ function Products() {
         </Container>
       </section>
 
-      <ProductBlock p={HRMS} />
+      {/* Product switcher */}
+      <nav className="jocproducts-jump" aria-label="Products on this page">
+        <Container>
+          <ul>
+            {PRODUCTS.map((p) => (
+              <li key={p.id}>
+                <a href={`#${p.id}`}>
+                  <strong>{p.shortName || "HRMS & Payroll"}</strong>
+                  <span>{p.tagline}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </nav>
+
+      {PRODUCTS.map((p) => (
+        <ProductBlock key={p.id} p={p} />
+      ))}
 
       {/* 5.4 More products coming soon */}
       <section className="jocproducts-section">
@@ -511,8 +760,8 @@ function Products() {
             New product categories under active evaluation
           </h2>
           <p className="jocproducts-sub joc-reveal joc-rv-left" style={delay(2)}>
-            Justonclick is actively evaluating new product categories beyond our flagship HRMS &
-            Payroll platform. As new products launch, each is added to this page using the exact structure
+            Justonclick is actively evaluating new product categories beyond HRMS & Payroll,
+            Sprintelora and Docelora. As new products launch, each is added to this page using the exact structure
             above — tagline, summary, live application link, modules, user roles, integrations,
             benefits, audience, security, and FAQs — so every product is documented consistently.
           </p>
@@ -559,7 +808,7 @@ function Products() {
             <span className="joc-bubble joc-bubble-bl joc-bubble-orange" />
             <h2>Need something our products don't cover yet?</h2>
             <p>
-              If HRMS & Payroll is close but not quite right, we can extend it — or
+              If one of our products is close but not quite right, we can extend it — or
               build the platform you need with the same team that runs ours.
             </p>
             <div className="jocproducts-cta-actions">

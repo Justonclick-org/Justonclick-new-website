@@ -4,6 +4,7 @@ import { Col, Container, Row } from "reactstrap";
 import {
   ArrowRight,
   Blocks,
+  BookOpen,
   BrainCircuit,
   Boxes,
   CheckCircle2,
@@ -11,6 +12,7 @@ import {
   Code2,
   Database,
   ExternalLink,
+  FolderKanban,
   Gauge,
   GitBranch,
   Layers,
@@ -47,9 +49,33 @@ import "./Home.css";
 const STATS = [
   { value: "3+", label: "Years of Experience" },
   { value: String(CLIENTS.length), label: "Client Projects Live" },
-  { value: "1", label: "SaaS Product in Production" },
+  { value: "3", label: "SaaS Products Live" },
   { value: "India", label: "Clients Served Across" },
   { value: "24/7", label: "Support Availability" },
+];
+
+/** Products that run on the HRMS account, shown under the HRMS feature card. */
+const COMPANION_PRODUCTS = [
+  {
+    id: "sprintelora",
+    tone: "orange",
+    icon: FolderKanban,
+    badge: "Projects & Work",
+    name: "Justonclick Sprintelora",
+    short: "Sprintelora",
+    text: "Every project, sprint and task in one place: a ranked backlog, sprint planning and a live board, on the same sign-in as HRMS.",
+    url: "https://sprintelora.justonclick.in/",
+  },
+  {
+    id: "docelora",
+    tone: "blue",
+    icon: BookOpen,
+    badge: "Knowledge",
+    name: "Justonclick Docelora",
+    short: "Docelora",
+    text: "Policies, guides and team notes in spaces, with versions, read-and-accept tracking and page restrictions by department.",
+    url: "https://docelora.justonclick.in/",
+  },
 ];
 
 const SERVICES = [
@@ -253,7 +279,7 @@ function Home() {
     <main>
       <Seo
         title="Justonclick | Software Development Company in Pune — Custom Software, Cloud & AI"
-        description="Justonclick is a Pune-based software development company building custom software, web and mobile apps, cloud and AI solutions — and the team behind Justonclick HRMS & Payroll."
+        description="Justonclick is a Pune-based software development company building custom software, web and mobile apps, cloud and AI solutions — and the team behind Justonclick HRMS & Payroll, Sprintelora and Docelora."
         path="/"
       />
       {/* 2.1 Hero */}
@@ -530,6 +556,33 @@ function Home() {
               </Col>
             </Row>
           </div>
+          <Row className="g-4 mt-1">
+            {COMPANION_PRODUCTS.map((p, i) => (
+              <Col lg={6} key={p.id}>
+                <div
+                  className={`jochome-product jochome-product-${p.tone} joc-reveal ${
+                    i ? "joc-rv-right" : "joc-rv-left"
+                  }`}
+                  style={delay(i + 1)}
+                >
+                  <span className="joc-bubble" />
+                  <span className="jochome-product-badge">
+                    <p.icon size={13} /> {p.badge}
+                  </span>
+                  <h3>{p.name}</h3>
+                  <p>{p.text}</p>
+                  <div className="d-flex flex-wrap gap-2">
+                    <a className="jochome-product-link" href={p.url} target="_blank" rel="noreferrer">
+                      Open {p.short} <ExternalLink size={15} />
+                    </a>
+                    <Link className="jochome-product-link" to={`/products#${p.id}`}>
+                      Details <ArrowRight size={15} />
+                    </Link>
+                  </div>
+                </div>
+              </Col>
+            ))}
+          </Row>
           <div className="text-center mt-5 joc-reveal">
             <Link to="/products" className="jochome-btn-primary">
               View All Products <ArrowRight size={17} />

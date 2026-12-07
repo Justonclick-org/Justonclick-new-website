@@ -13,6 +13,7 @@ import Careers from "../pages/website/Careers";
 import Blog from "../pages/website/Blog";
 import BlogPost from "../pages/website/BlogPost";
 import NotFound from "../pages/website/NotFound";
+import { PrivacyPolicy, Terms } from "../pages/website/Legal";
 
 
 const WebsiteRoutes = () => {
@@ -95,6 +96,22 @@ const WebsiteRoutes = () => {
         element={
           <WebsiteLayout>
             <CaseStudy />
+          </WebsiteLayout>
+        }
+      />
+        <Route
+        path="/privacy-policy"
+        element={
+          <WebsiteLayout>
+            <PrivacyPolicy />
+          </WebsiteLayout>
+        }
+      />
+        <Route
+        path="/terms"
+        element={
+          <WebsiteLayout>
+            <Terms />
           </WebsiteLayout>
         }
       />

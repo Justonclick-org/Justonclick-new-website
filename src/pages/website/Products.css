@@ -66,6 +66,66 @@
   background: var(--joc-line);
 }
 
+.jocproducts-section[id] {
+  scroll-margin-top: 90px;
+}
+
+/* ---------- product switcher ---------- */
+.jocproducts-jump {
+  padding: 1.6rem 0 0;
+}
+
+.jocproducts-jump ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.jocproducts-jump a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--joc-line);
+  border-radius: var(--joc-radius);
+  background: var(--joc-surface);
+  box-shadow: var(--joc-shadow-sm);
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.jocproducts-jump a:hover,
+.jocproducts-jump a:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--joc-blue);
+  box-shadow: var(--joc-shadow-md);
+}
+
+.jocproducts-jump strong {
+  color: var(--joc-ink);
+  font-size: 1rem;
+}
+
+.jocproducts-jump span {
+  color: var(--joc-body);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 767.98px) {
+  .jocproducts-jump ul {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+}
+
 /* ---------- product banner ---------- */
 .jocproducts-banner {
   position: relative;

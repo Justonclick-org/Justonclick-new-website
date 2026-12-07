@@ -1,0 +1,103 @@
+/* Legal pages (Privacy Policy, Terms of Use) — unique prefix: joclegal- */
+
+.joclegal-updated {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0369a1;
+}
+
+.joclegal-body {
+  padding: 3.5rem 0 5rem;
+}
+
+.joclegal-grid {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.joclegal-toc {
+  position: sticky;
+  top: 100px;
+  padding: 1.3rem 1.4rem;
+  border: 1px solid var(--joc-line);
+  border-radius: var(--joc-radius);
+  background: var(--joc-surface-alt);
+}
+
+.joclegal-toc strong {
+  display: block;
+  margin-bottom: 0.7rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--joc-ink);
+}
+
+.joclegal-toc ol {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+
+.joclegal-toc a {
+  color: var(--joc-body);
+  text-decoration: none;
+}
+
+.joclegal-toc a:hover,
+.joclegal-toc a:focus-visible {
+  color: #0369a1;
+}
+
+.joclegal-content {
+  max-width: 76ch;
+}
+
+.joclegal-content section {
+  scroll-margin-top: 90px;
+  padding-bottom: 1.6rem;
+  margin-bottom: 1.6rem;
+  border-bottom: 1px solid var(--joc-line);
+}
+
+.joclegal-content section:last-child {
+  border-bottom: 0;
+}
+
+.joclegal-content h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.8rem;
+}
+
+.joclegal-content p,
+.joclegal-content li {
+  color: var(--joc-body);
+  line-height: 1.85;
+}
+
+.joclegal-content ul {
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.joclegal-content a {
+  color: #0369a1;
+  font-weight: 600;
+}
+
+@media (max-width: 991.98px) {
+  .joclegal-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .joclegal-toc {
+    position: static;
+  }
+}

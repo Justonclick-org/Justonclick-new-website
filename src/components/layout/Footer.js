@@ -28,6 +28,17 @@ const EXPERTISE = [
   { label: "Technologies", to: "/technologies" },
 ];
 
+const PRODUCTS = [
+  { label: "Justonclick HRMS & Payroll", url: "https://hrms.justonclick.in/" },
+  { label: "Sprintelora — Projects & Work", url: "https://sprintelora.justonclick.in/" },
+  { label: "Docelora — Knowledge", url: "https://docelora.justonclick.in/" },
+];
+
+const LEGAL = [
+  { label: "Privacy Policy", to: "/privacy-policy" },
+  { label: "Terms of Use", to: "/terms" },
+];
+
 const SOCIAL_ICONS = { LinkedIn: FaLinkedinIn };
 
 function Footer() {
@@ -43,8 +54,8 @@ function Footer() {
             <img src={logo} alt="Justonclick logo" className="jocfoot-logo" width={400} height={90} />
             <p className="jocfoot-about">
               Justonclick designs, builds, and operates custom software, cloud
-              infrastructure, and AI-driven systems — and runs its own HRMS &
-              Payroll platform in production every day.
+              infrastructure, and AI-driven systems — and runs its own products,
+              HRMS &amp; Payroll, Sprintelora and Docelora, in production every day.
             </p>
             <div className="jocfoot-social">
               {SOCIAL.map(({ label, url }) => {
@@ -88,15 +99,13 @@ function Footer() {
           <Col lg={3} sm={12}>
             <h3 className="jocfoot-title">Products & Contact</h3>
             <ul className="jocfoot-contact">
-              <li>
-                <a
-                  href="https://hrms.justonclick.in/login"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Justonclick HRMS & Payroll
-                </a>
-              </li>
+              {PRODUCTS.map((p) => (
+                <li key={p.url}>
+                  <a href={p.url} target="_blank" rel="noreferrer">
+                    {p.label}
+                  </a>
+                </li>
+              ))}
               <li>
                 <a href={CONTACT.phoneHref}>{CONTACT.phone}</a>
               </li>
@@ -113,7 +122,13 @@ function Footer() {
         {/* Bottom Bar */}
         <div className="jocfoot-bottom">
           <span>© {new Date().getFullYear()} Justonclick. All rights reserved.</span>
-          <span>
+          <span className="jocfoot-legal">
+            {LEGAL.map((l) => (
+              <Link key={l.to} to={l.to}>
+                {l.label}
+              </Link>
+            ))}
+
             <Link
               to="/contact"
               onClick={() =>
