@@ -77,6 +77,7 @@ function Contact() {
         title="Contact Justonclick | Software Development Company in Pune"
         description="Talk to Justonclick about custom software, apps, cloud, AI or HRMS & Payroll. Call +91 97634 93333, email info@justonclick.in, or visit us in Pimple Nilakh, Pune."
         path="/contact"
+        breadcrumbs={[{ name: "Contact", path: "/contact" }]}
       />
       {/* Hero */}
       <section className="jocpage-hero">

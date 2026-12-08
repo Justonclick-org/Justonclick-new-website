@@ -4,14 +4,14 @@ import WebsiteRoutes from "./routes/WebsiteRoutes";
 // import AdminRoutes from "./routes/AdminRoutes";
 // import AuthProvider from "./context/AuthContext";
 import ScrollToTop from "./components/ScrollToTop";
-// import CookieConsent from "./components/layout/CookieConsent";
+import CookieConsent from "./components/layout/CookieConsent";
 
 function App() {
   return (
     <BrowserRouter basename={process.env.PUBLIC_URL}>
       {/* <AuthProvider> */}
         <ScrollToTop />
-        {/* <CookieConsent /> */}
+        <CookieConsent />
         <Routes>
           {/* Public Website */}
           <Route path="/*" element={<WebsiteRoutes />} />

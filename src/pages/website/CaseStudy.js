@@ -80,7 +80,7 @@ const CASES = [
     challenges:
       "Designing a compliance rule engine flexible enough to handle statutory changes (PF, ESI, TDS) without requiring a code change for every regulatory update.",
     results: [
-      "Payroll processing time cut from days to hours",
+      "Attendance, leave, payroll and statutory deductions brought into one monthly payroll run",
       "Statutory compliance risk reduced through built-in rule engines, applied automatically every cycle",
       "HR data centralized in one auditable system instead of scattered spreadsheets",
       "Every employee given a modern self-service experience, reducing routine HR queries",
@@ -456,6 +456,7 @@ function CaseStudies() {
         title="Case Studies | Software Projects Delivered by Justonclick, Pune"
         description="How Justonclick built HRMS & Payroll, a dental clinic website with WhatsApp booking, and a KYC provider's website — the problem, architecture, stack and results."
         path="/case-studies"
+        breadcrumbs={[{ name: "Case Studies", path: "/case-studies" }]}
       />
       {/* ---------------- Hero ---------------- */}
       <section className="joccase-hero">

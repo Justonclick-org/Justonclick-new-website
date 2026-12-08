@@ -99,8 +99,8 @@ const PRIVACY_SECTIONS = [
           links you include. We also receive whatever you send when you email or call us directly.
         </p>
         <p>
-          <strong>Usage data.</strong> We use Google Tag Manager to load Google Analytics 4, which
-          sets cookies to measure how the site is used: pages viewed, how you arrived, device and
+          <strong>Usage data.</strong> We use Google Tag Manager to load Google Analytics 4, which,
+          with your permission, sets cookies to measure how the site is used: pages viewed, how you arrived, device and
           browser type, approximate location and similar technical details. We also record when
           someone clicks a contact or demo button, starts a form or opens the email to send it. We
           never send the contents of form fields to analytics.
@@ -147,8 +147,11 @@ const PRIVACY_SECTIONS = [
     body: (
       <>
         <p>
-          Analytics cookies are set by Google Analytics. You can block or delete cookies in your
-          browser settings, or install Google's{" "}
+          Analytics cookies are set by Google Analytics only after you choose "Allow analytics"
+          in the cookie notice. Until then, Google Consent Mode keeps analytics cookies off and
+          only cookieless, aggregate measurements are sent. You can change your choice at any
+          time with "Cookie settings" in the footer, block or delete cookies in your browser
+          settings, or install Google's{" "}
           <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noreferrer">
             Analytics opt-out browser add-on
           </a>
@@ -362,6 +365,7 @@ export function PrivacyPolicy() {
         description:
           "How Justonclick handles personal data on justonclick.in: enquiries, job applications, analytics cookies, your rights and how to contact us.",
         path: "/privacy-policy",
+        breadcrumbs: [{ name: "Privacy Policy", path: "/privacy-policy" }],
       }}
       sections={PRIVACY_SECTIONS}
     />
@@ -379,6 +383,7 @@ export function Terms() {
         description:
           "Terms of use for the Justonclick website: content and intellectual property, acceptable use, links, liability and governing law.",
         path: "/terms",
+        breadcrumbs: [{ name: "Terms of Use", path: "/terms" }],
       }}
       sections={TERMS_SECTIONS}
     />

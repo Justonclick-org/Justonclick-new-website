@@ -12,7 +12,7 @@ import {
   Sparkles,
   Workflow,
 } from "lucide-react";
-import Seo from "../../components/Seo";
+import Seo, { faqPage } from "../../components/Seo";
 import TrackedLink from "../../components/TrackedLink";
 import { CTA_LOCATION } from "../../utils/analytics";
 import { useScrollReveal } from "../../hooks/useScrollReveal";
@@ -23,8 +23,7 @@ import "./Pages.css"; // adjust if Page.css is in a different location
 
 const delay = (i) => ({ transitionDelay: `${Math.min(i, 7) * 80}ms` });
 
-const SERVICES_JSONLD = {
-  "@context": "https://schema.org",
+const SERVICES_LIST = {
   "@type": "ItemList",
   name: "Justonclick software development services",
   itemListElement: SERVICES.map((s, i) => ({
@@ -39,6 +38,11 @@ const SERVICES_JSONLD = {
       areaServed: "IN",
     },
   })),
+};
+
+const SERVICES_JSONLD = {
+  "@context": "https://schema.org",
+  "@graph": [SERVICES_LIST, faqPage(SERVICES.flatMap((s) => s.faqs || []))],
 };
 
 function ServiceBlock({ service, index }) {
@@ -210,6 +214,7 @@ function Services() {
         title="Software Development Services in Pune | Custom Software, Cloud, AI & Mobile Apps | Justonclick"
         description="23 software development services from Justonclick, Pune: custom software, web and mobile app development, cloud, DevOps, AI & ML, ERP & CRM, HRMS, QA testing and dedicated teams."
         path="/services"
+        breadcrumbs={[{ name: "Services", path: "/services" }]}
         jsonLd={SERVICES_JSONLD}
       />
       {/* Hero */}

@@ -160,3 +160,17 @@
   flex-wrap: wrap;
   gap: 0.4rem 1.25rem;
 }
+
+.jocfoot-linkbtn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #a9bcd1;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.jocfoot-linkbtn:hover {
+  color: var(--joc-orange);
+}

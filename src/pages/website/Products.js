@@ -34,7 +34,7 @@ import {
   Users,
   Wallet,
 } from "lucide-react";
-import Seo from "../../components/Seo";
+import Seo, { faqPage } from "../../components/Seo";
 import TrackedLink from "../../components/TrackedLink";
 import { CTA_LOCATION } from "../../utils/analytics";
 import { useScrollReveal } from "../../hooks/useScrollReveal";
@@ -54,7 +54,7 @@ const HRMS = {
   name: "Justonclick HRMS & Payroll",
   tagline: "One platform for people, attendance, and pay.",
   summary:
-    "Automate hiring, attendance, leave, payroll, and compliance in a single, secure platform your HR team will actually enjoy using.",
+    "Automate hiring, attendance, leave, payroll, and compliance in a single, secure platform built for Indian HR and payroll teams.",
   url: "https://hrms.justonclick.in/",
   status: "In production",
   operatingSystem: "Web, Android",
@@ -123,7 +123,7 @@ const HRMS = {
     "Payroll journal export for accounting",
   ],
   benefits: [
-    "Cuts payroll processing time from days to hours",
+    "Attendance, leave and statutory deductions flow into one monthly payroll run",
     "PF, ESI, professional tax and TDS calculated in every payroll run",
     "Attendance verified by geo-fence and face check feeds straight into pay",
     "One employee record shared by every module, on web and Android",
@@ -380,7 +380,7 @@ const PRODUCTS_JSONLD = {
     operatingSystem: p.operatingSystem,
     featureList: p.modules.map((m) => m.title),
     publisher: { "@id": "https://justonclick.in/#organization" },
-  })),
+  })).concat(faqPage(PRODUCTS.flatMap((p) => p.faqs))),
 };
 
 export const ROADMAP = [
@@ -698,6 +698,7 @@ function Products() {
         title="Products: HRMS & Payroll, Sprintelora & Docelora | Justonclick"
         description="Justonclick products: HRMS & Payroll with attendance, leave, payroll and statutory compliance; Sprintelora for projects, sprints and tasks; Docelora for policies, guides and team knowledge. One sign-in."
         path="/products"
+        breadcrumbs={[{ name: "Products", path: "/products" }]}
         jsonLd={PRODUCTS_JSONLD}
       />
       {/* 5.1 Hero */}

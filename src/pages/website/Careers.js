@@ -25,7 +25,7 @@ const WHY = [
   {
     icon: Rocket,
     title: "Work on software that's live",
-    text: "We run our own HRMS & Payroll platform in production. What you build gets used by real people, not parked after a demo.",
+    text: "We run our own products, HRMS & Payroll, Sprintelora and Docelora, in production. What you build is used by real teams every day.",
   },
   {
     icon: Layers,
@@ -35,7 +35,7 @@ const WHY = [
   {
     icon: Code2,
     title: "A modern, practical stack",
-    text: "React, Node.js, Python, cloud, DevOps, and AI, chosen because they hold up in production, not because they're trendy.",
+    text: "React, Node.js, Python, cloud, DevOps and AI: the same tools we use on client projects and our own products.",
   },
   {
     icon: ShieldCheck,
@@ -83,6 +83,7 @@ function Careers() {
         title="Careers at Justonclick | Software Developer Jobs in Pune"
         description="Join Justonclick in Pune and build client platforms and our own production software with React, Node.js, Python, cloud and AI. Send your CV to apply."
         path="/careers"
+        breadcrumbs={[{ name: "Careers", path: "/careers" }]}
       />
       {/* Hero */}
       <section className="jocpage-hero">

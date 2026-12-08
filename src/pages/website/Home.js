@@ -51,7 +51,7 @@ const STATS = [
   { value: String(CLIENTS.length), label: "Client Projects Live" },
   { value: "3", label: "SaaS Products Live" },
   { value: "India", label: "Clients Served Across" },
-  { value: "24/7", label: "Support Availability" },
+  { value: "Mon–Sat", label: "Business-Hours Support (IST)" },
 ];
 
 /** Products that run on the HRMS account, shown under the HRMS feature card. */
@@ -83,7 +83,7 @@ const SERVICES = [
     icon: Code2,
     id: "custom-software-development",
     title: "Custom Software Development",
-    text: "Bespoke systems built around your exact workflows, not a generic feature set.",
+    text: "Software designed around how your team already works.",
   },
   {
     icon: Cloud,
@@ -101,7 +101,7 @@ const SERVICES = [
     icon: Smartphone,
     id: "mobile-app-development",
     title: "Mobile App Development",
-    text: "Native and cross-platform apps engineered to be maintained, not just launched.",
+    text: "Android and iOS apps that pass store review and stay easy to update.",
   },
   {
     icon: ServerCog,
@@ -121,7 +121,7 @@ const OVERVIEW = [
   {
     icon: Target,
     title: "Our mission",
-    text: "Close the gap between generic software and what a specific business actually needs to operate well.",
+    text: "Build software that fits how a business really works, instead of making the business fit the software.",
   },
   {
     icon: Boxes,
@@ -138,7 +138,7 @@ const OVERVIEW = [
   {
     icon: Gauge,
     title: "Long-term by design",
-    text: "We stay accountable for the system once it is live, not only until sign-off.",
+    text: "The engineers who build your system keep supporting it after go-live.",
   },
 ];
 
@@ -264,7 +264,7 @@ const WORK = [
 ];
 
 const OUTCOMES = [
-  { text: "Payroll processing time cut from days to hours", src: "Justonclick HRMS & Payroll" },
+  { text: "Attendance, leave, payroll and statutory deductions handled in one monthly run", src: "Justonclick HRMS & Payroll" },
   ...CLIENTS.map((c) => ({ text: c.outcome, src: c.name })),
 ];
 
@@ -295,12 +295,12 @@ function Home() {
                 IT Services & Digital Engineering · Pune, India
               </span>
               <h1 className="jochome-hero-title joc-reveal" style={delay(1)}>
-                Custom software development that <span>runs your business</span>, not just launches it.
+                Custom software development, <span>built and run</span> by one Pune team.
               </h1>
               <p className="jochome-hero-text joc-reveal" style={delay(2)}>
-                We design, build, and operate custom software, cloud infrastructure, and AI-driven
-                systems for organizations that need a long-term technology partner — not another
-                agency handing off a project and moving on.
+                We design, build, and support custom software, cloud infrastructure, and AI systems
+                for organizations that want one technology partner for the long run. We stay on
+                after launch and keep the system running.
               </p>
               <div className="jochome-hero-actions joc-reveal" style={delay(3)}>
                 <TrackedLink
@@ -405,9 +405,8 @@ function Home() {
                 production software products that we design, ship, and run ourselves.
               </p>
               <p className="jochome-sub joc-reveal" style={delay(3)}>
-                That combination means every engagement is led by engineers who have felt the
-                consequences of their own architectural decisions in daily production use, not just
-                in a handover document.
+                So the engineers on your project have run their own software in production and
+                know what tends to break after go-live, and they plan for it from the start.
               </p>
             </Col>
             <Col lg={6}>
@@ -596,7 +595,7 @@ function Home() {
         <Container>
           <div className="joc-reveal">
             <span className="jochome-eyebrow">Industries We Serve</span>
-            <h2 className="jochome-heading">Domain context, not just code</h2>
+            <h2 className="jochome-heading">Software shaped by each industry’s rules</h2>
           </div>
         </Container>
         <div className="joc-reveal">

@@ -37,12 +37,12 @@ const VALUES = [
   {
     icon: Layers,
     title: "Security",
-    text: "Data protection and access control are part of the architecture, not an afterthought.",
+    text: "Data protection and access control are designed in from the first sprint.",
   },
   {
     icon: Handshake,
     title: "Partnership",
-    text: "We measure success by whether you'd want to work with us again, not just by delivery.",
+    text: "We count a project as a success when you'd choose to work with us again.",
   },
 ];
 
@@ -50,7 +50,7 @@ const TRUST = [
   {
     icon: Rocket,
     title: "We Run What We Build",
-    text: "We don't just build software for clients — we operate our own HR & payroll platform in production, every day.",
+    text: "Alongside client work, we operate our own products, HRMS & Payroll, Sprintelora and Docelora, in production every day.",
   },
   {
     icon: Layers,
@@ -65,7 +65,7 @@ const TRUST = [
   {
     icon: Eye,
     title: "Transparent Partnership",
-    text: "Clear scope, honest timelines, and direct access to the people actually building your product.",
+    text: "Clear scope, honest timelines, and direct access to the engineers building your product.",
   },
 ];
 
@@ -98,6 +98,7 @@ function About() {
         title="About Justonclick | Software Engineering Company in Pune"
         description="Justonclick is a Pune-based software engineering company that builds custom software for clients and runs its own HRMS & Payroll platform in daily production."
         path="/about"
+        breadcrumbs={[{ name: "About", path: "/about" }]}
       />
       {/* hero */}
       <section className="jocpage-hero">
@@ -204,9 +205,9 @@ function About() {
                 </div>
                 <h3>Mission</h3>
                 <p>
-                  To close the gap between generic software and what a specific business actually
-                  needs to operate well — through custom engineering, cloud and AI expertise, and a
-                  delivery model built around outcomes rather than handoffs.
+                  To build software that fits how each business really works, through custom
+                  engineering, cloud and AI expertise, and a delivery model judged by outcomes
+                  rather than handoffs.
                 </p>
               </div>
             </Col>
@@ -219,9 +220,10 @@ function About() {
                 </div>
                 <h3>Future Development: what we're building next</h3>
                 <p className="jocabout-text">
-                  HRMS & Payroll is our first product, not our last. Next, we plan to turn the
-                  problems we solve most often for clients into products of our own — each one
-                  built, run, and proven in production before we offer it.
+                  HRMS & Payroll came first. Sprintelora for projects and Docelora for team
+                  knowledge now run alongside it on the same sign-in. Next, we plan to turn the
+                  problems we solve most often for clients into products, and each one will run in
+                  production before we offer it.
                 </p>
                 <ul className="jocabout-future-list">
                   {ROADMAP.map((r) => (
@@ -349,8 +351,8 @@ function About() {
             <span className="joc-bubble joc-bubble-bl joc-bubble-orange" />
             <h2>Want to see how we would approach your project?</h2>
             <p>
-              Book a call with the people who would actually build your system. Bring the
-              problem; we'll bring questions, not a sales deck.
+              Book a call with the engineers who would build your system. Bring the problem, and
+              we'll come with questions rather than a sales deck.
             </p>
             <div className="jocabout-cta-actions">
               <TrackedLink

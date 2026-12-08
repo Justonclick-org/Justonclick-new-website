@@ -33,10 +33,10 @@ export const SERVICES = [
     icon: Code2,
     title: "Custom Software Development",
     overview:
-      "Bespoke software built around your exact workflows, not a generic feature set forced into your business. We handle everything from requirements discovery to architecture, build, and long-term support.",
+      "Software designed around your workflows instead of a generic feature set. We cover requirements, architecture, build, and long-term support.",
     benefits: [
       "Eliminates workarounds forced by off-the-shelf tools",
-      "Software that scales with your business model, not against it",
+      "Software that grows with your business model",
       "Full ownership of source code and architecture",
       "A single team accountable from spec to production",
     ],
@@ -108,7 +108,7 @@ export const SERVICES = [
     icon: Globe,
     title: "Web Application Development",
     overview:
-      "Fast, accessible, SEO-ready web applications and platforms engineered for real usage patterns, not just demo polish.",
+      "Fast, accessible, SEO-ready web applications built for how people use them every day.",
     benefits: [
       "Performance and accessibility built in, not retrofitted",
       "SEO-ready architecture from the first commit",
@@ -127,7 +127,7 @@ export const SERVICES = [
     faqs: [
       {
         q: "Will the site work well on mobile?",
-        a: "Every build is responsive-first and tested across real device breakpoints, not just browser resizing.",
+        a: "Every build is responsive-first and tested on real phones, tablets and desktops.",
       },
       {
         q: "Do you handle SEO?",
@@ -184,7 +184,7 @@ export const SERVICES = [
     icon: Blocks,
     title: "SaaS Product Development",
     overview:
-      "Multi-tenant, subscription-ready software products architected for the operational realities of running a SaaS business, not just the first release.",
+      "Multi-tenant, subscription-ready products designed for billing, onboarding and support from day one.",
     benefits: [
       "Multi-tenancy and role-based access built in from the architecture stage",
       "Billing/subscription-ready foundations",
@@ -219,9 +219,9 @@ export const SERVICES = [
     icon: Palette,
     title: "UI/UX Design",
     overview:
-      "Interface design grounded in how real users actually behave, not just visual trends — wireframed, tested, and handed off as a build-ready system.",
+      "Interface design based on how your users behave: wireframed, tested, and handed over as a build-ready design system.",
     benefits: [
-      "Designs based on user flows, not just aesthetics",
+      "Designs based on user flows and research",
       "A reusable design system, not one-off screens",
       "Accessibility considered from the first wireframe",
       "A build-ready handoff that engineering can implement without guesswork",
@@ -301,7 +301,7 @@ export const SERVICES = [
     icon: CloudCog,
     title: "Cloud Solutions",
     overview:
-      "Cloud architecture, setup, and migration designed for the infrastructure a business actually needs at its current and next stage of growth.",
+      "Cloud architecture, setup, and migration sized for where your business is now and where it's heading.",
     benefits: [
       "Right-sized infrastructure instead of over- or under-provisioning",
       "A documented, repeatable environment instead of manual configuration",
@@ -360,7 +360,7 @@ export const SERVICES = [
     faqs: [
       {
         q: "Do we need Kubernetes for this?",
-        a: "Only where your scale and deployment complexity actually justify it — we right-size the recommendation.",
+        a: "Only where your scale and deployment complexity justify it. We size the recommendation to your needs.",
       },
       {
         q: "Can you work with our existing DevOps team?",
@@ -378,8 +378,8 @@ export const SERVICES = [
     overview:
       "Practical AI and ML built around a specific business problem — not a proof-of-concept that never reaches production.",
     benefits: [
-      "Solutions scoped around a measurable business outcome, not a technology demo",
-      "Production-grade deployment, not a notebook that never ships",
+      "Solutions scoped around a measurable business outcome",
+      "Deployed to production with monitoring and evaluation",
       "A clear evaluation framework so results can be measured and trusted",
       "Guardrails and monitoring appropriate for AI systems specifically",
     ],
@@ -400,11 +400,11 @@ export const SERVICES = [
     faqs: [
       {
         q: "Do you build custom models or use existing AI APIs?",
-        a: "Both — we choose based on what actually solves the problem fastest and most reliably.",
+        a: "Both. We choose whichever solves the problem fastest and most reliably.",
       },
       {
         q: "How do you handle AI accuracy and reliability concerns?",
-        a: "Every AI system ships with an evaluation framework and monitoring, not just a launch-day demo.",
+        a: "Every AI system ships with an evaluation framework and monitoring after launch.",
       },
     ],
     cta: "Explore an AI Use Case",
@@ -416,11 +416,11 @@ export const SERVICES = [
     icon: Database,
     title: "Data Engineering & Analytics",
     overview:
-      "Data pipelines and analytics infrastructure that turn scattered operational data into something leadership can actually query and trust.",
+      "Data pipelines and analytics that turn scattered operational data into reports leadership can query and trust.",
     benefits: [
       "A single source of truth instead of conflicting spreadsheets",
       "Pipelines that run reliably on schedule, not manually triggered",
-      "Dashboards built around the questions leadership actually asks",
+      "Dashboards built around the questions leadership asks",
       "A data architecture that scales as data volume grows",
     ],
     process: [
@@ -496,9 +496,9 @@ export const SERVICES = [
     icon: LayoutDashboard,
     title: "ERP & CRM Development",
     overview:
-      "Enterprise resource planning and customer relationship management systems built around your actual operating model, not a rigid template.",
+      "Enterprise resource planning and customer relationship management systems built around your operating model.",
     benefits: [
-      "Modules that match how your business actually operates, not a generic template",
+      "Modules that match how your business operates",
       "A single system of record instead of disconnected spreadsheets and tools",
       "Role-based access matched to your organizational structure",
       "A system built to be extended as the business grows",
@@ -616,7 +616,7 @@ export const SERVICES = [
       "Fast, conversion-focused storefront experience",
       "Inventory, order, and payment flows that hold up under real traffic",
       "Integration with existing payment gateways and logistics providers",
-      "An admin experience your team can actually run day to day",
+      "An admin panel your team can run day to day",
     ],
     process: [
       "Catalog & checkout flow design",
@@ -652,9 +652,9 @@ export const SERVICES = [
     title: "QA & Software Testing",
     overview: "Manual and automated testing built into the delivery process, not bolted on right before launch.",
     benefits: [
-      "Bugs caught before they reach production, not after a customer reports them",
+      "Bugs caught before they reach production",
       "Automated regression coverage that scales with the codebase",
-      "Performance and load testing before launch, not after an incident",
+      "Performance and load testing before launch",
       "A documented test suite your team can maintain long-term",
     ],
     process: [
@@ -828,7 +828,7 @@ export const SERVICES = [
     industries: ["Healthcare", "Real Estate", "Human Resources"],
     deliverables: [
       "SLA agreement & escalation process",
-      "24/7 monitoring with defined escalation",
+      "Monitoring and alerts with a defined escalation path",
       "Ongoing support & incident response",
       "Regular performance reporting",
     ],
@@ -854,9 +854,9 @@ export const SERVICES = [
       "Individual engineers or designers who plug directly into your existing team and process, without the overhead of a full engagement.",
     benefits: [
       "Add specific skills or capacity without a lengthy hiring process",
-      "Augmented staff work inside your existing tools and process, not a separate one",
+      "Augmented staff work inside your existing tools and process",
       "Flexible scaling up or down as project needs change",
-      "Direct access to the engineer, not a layer of account management",
+      "Direct access to the engineer, without layers of account management",
     ],
     process: [
       "Skills & capacity gap assessment",
@@ -892,7 +892,7 @@ export const SERVICES = [
     overview:
       "A cross-functional team embedded with you long-term, built around your product roadmap rather than a single fixed deliverable.",
     benefits: [
-      "A stable team that builds deep product knowledge over time, not a rotating cast",
+      "A stable team that builds deep product knowledge over time",
       "Scales up or down with your roadmap instead of being re-scoped project by project",
       "The same delivery discipline used on Justonclick's own products",
       "Direct communication with the team building your product",

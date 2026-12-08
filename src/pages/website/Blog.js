@@ -32,6 +32,7 @@ function Blog() {
         title="Blog & Insights | HR, Payroll & Attendance Guides | Justonclick"
         description="Practical guides on payroll, statutory compliance (PF, ESI, TDS) and attendance from the team that builds and runs Justonclick HRMS."
         path="/blog"
+        breadcrumbs={[{ name: "Blog", path: "/blog" }]}
       />
       <section className="jocpage-hero">
         <span className="jocpage-hero-grid" />

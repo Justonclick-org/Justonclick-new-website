@@ -71,6 +71,10 @@ function BlogPost() {
         title={`${post.title} | Justonclick Blog`}
         description={post.excerpt}
         path={`/blog/${post.slug}`}
+        breadcrumbs={[
+          { name: "Blog", path: "/blog" },
+          { name: post.title, path: `/blog/${post.slug}` },
+        ]}
         image={post.cover}
         type="article"
         published={post.published}

@@ -43,11 +43,59 @@ function setJsonLd(data) {
   el.textContent = JSON.stringify(data);
 }
 
+/** FAQPage node from [{ q, a }] — only for FAQs that are visible on the same page. */
+export const faqPage = (faqs) => ({
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+});
+
+/** BreadcrumbList from [{ name, path }], with Home prepended. */
+function breadcrumbList(items) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: [{ name: "Home", path: "/" }, ...items].map((c, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.name,
+      item: SITE_URL + c.path,
+    })),
+  };
+}
+
+/** Merge a page's own JSON-LD (single node or @graph) with its breadcrumb into one @graph. */
+function buildJsonLd(jsonLd, breadcrumbs) {
+  const nodes = [];
+  if (jsonLd) {
+    const { "@context": _ctx, "@graph": graph, ...rest } = jsonLd;
+    if (graph) nodes.push(...graph);
+    if (Object.keys(rest).length) nodes.push(rest);
+  }
+  if (breadcrumbs?.length) nodes.push(breadcrumbList(breadcrumbs));
+  if (!nodes.length) return null;
+  return { "@context": "https://schema.org", "@graph": nodes };
+}
+
 /**
  * Per-page title, description, canonical URL, Open Graph / Twitter tags and JSON-LD.
  * Updates the tags already in public/index.html, so the prerendered HTML carries them too.
+ * breadcrumbs: [{ name, path }] for this page (Home is added automatically).
  */
-function Seo({ title, description, path = "/", image, type = "website", published, jsonLd, noindex }) {
+function Seo({
+  title,
+  description,
+  path = "/",
+  image,
+  type = "website",
+  published,
+  jsonLd,
+  breadcrumbs,
+  noindex,
+}) {
+  const schemaKey = JSON.stringify(buildJsonLd(jsonLd, breadcrumbs));
   useEffect(() => {
     const url = SITE_URL + path;
     const img = image ? SITE_URL + image : DEFAULT_IMAGE;
@@ -67,8 +115,8 @@ function Seo({ title, description, path = "/", image, type = "website", publishe
     setMeta("name", "twitter:image", img);
     setMeta("property", "article:published_time", published);
 
-    setJsonLd(jsonLd);
-  }, [title, description, path, image, type, published, jsonLd, noindex]);
+    setJsonLd(JSON.parse(schemaKey));
+  }, [title, description, path, image, type, published, schemaKey, noindex]);
 
   return null;
 }

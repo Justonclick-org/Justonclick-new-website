@@ -5,6 +5,7 @@ import logo from "../assets/Justonclick-final.png";
 import { FaLinkedinIn } from "react-icons/fa6";
 import { CONTACT, SOCIAL } from "../../utils/constants";
 import { CTA_LOCATION, trackCtaClick } from "../../utils/analytics";
+import { openCookieSettings } from "./CookieConsent";
 import "./Footer.css";
 
 const COMPANY = [
@@ -128,6 +129,9 @@ function Footer() {
                 {l.label}
               </Link>
             ))}
+            <button type="button" className="jocfoot-linkbtn" onClick={openCookieSettings}>
+              Cookie settings
+            </button>
 
             <Link
               to="/contact"

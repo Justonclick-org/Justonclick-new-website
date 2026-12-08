@@ -31,7 +31,7 @@ const CATEGORIES = [
     name: "Frontend",
     icon: Monitor,
     blurb:
-      "Interfaces that feel instant — component-driven, type-safe, and pixel-precise across every viewport.",
+      "Component-based interfaces in TypeScript that work well on phones, tablets and desktops.",
     items: ["React", "Next.js", "Angular", "Vue.js", "HTML5", "CSS3", "TypeScript"],
     variant: "marquee",
     reveal: "joc-rv-left",
@@ -42,7 +42,7 @@ const CATEGORIES = [
     name: "Backend",
     icon: ServerCog,
     blurb:
-      "APIs and services engineered for correctness first — then tuned for throughput and cost.",
+      "APIs and services built to be correct first, then tuned for speed and running cost.",
     items: ["Node.js", "NestJS", "Express.js", "Java", "Spring Boot", ".NET", "Python", "PHP"],
     variant: "grid",
     reveal: "joc-rv-right",
@@ -53,7 +53,7 @@ const CATEGORIES = [
     name: "Mobile",
     icon: Smartphone,
     blurb:
-      "Native performance with shared-code efficiency — one product experience on every device.",
+      "Cross-platform apps from one codebase, with native builds where a project needs them.",
     items: ["React Native", "Flutter", "Android (native)", "iOS (native)"],
     variant: "phone",
     reveal: "joc-rv-zoom",
@@ -64,7 +64,7 @@ const CATEGORIES = [
     name: "Cloud",
     icon: Cloud,
     blurb:
-      "Right-sized architecture on the big three — resilient, observable, and cost-aware by default.",
+      "Architecture on AWS, Azure or Google Cloud, sized for today's load and monitored from day one.",
     items: ["AWS", "Azure", "Google Cloud"],
     variant: "big",
     reveal: "joc-rv-blur",
@@ -75,7 +75,7 @@ const CATEGORIES = [
     name: "Databases",
     icon: Database,
     blurb:
-      "The right store for each workload — relational integrity, document flexibility, and in-memory speed.",
+      "Relational, document and in-memory databases, chosen to suit each workload.",
     items: ["PostgreSQL", "MySQL", "SQL Server", "MongoDB", "Redis"],
     variant: "list",
     reveal: "joc-rv-tilt",
@@ -86,7 +86,7 @@ const CATEGORIES = [
     name: "DevOps",
     icon: Workflow,
     blurb:
-      "Pipelines that ship safely and often — infrastructure as code, automated end to end.",
+      "Containers, CI/CD pipelines and infrastructure as code for frequent, low-risk releases.",
     items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions", "Terraform", "Ansible"],
     variant: "pipeline",
     reveal: "joc-rv-skew",
@@ -97,7 +97,7 @@ const CATEGORIES = [
     name: "AI",
     icon: BrainCircuit,
     blurb:
-      "Practical AI in production — retrieval, agents, and models wired into real workflows.",
+      "Retrieval, agents and language models connected to everyday business workflows.",
     items: ["OpenAI", "LangChain", "MCP", "Python", "Vector Databases", "Machine Learning", "NLP"],
     variant: "orbit",
     reveal: "joc-rv-flip",
@@ -108,7 +108,7 @@ const CATEGORIES = [
     name: "Security",
     icon: ShieldCheck,
     blurb:
-      "Secure by design — identity, access, and encryption built in from the first commit.",
+      "Identity, access control and encryption planned from the first commit.",
     items: ["OAuth", "JWT", "SSO", "IAM", "Encryption"],
     variant: "shield",
     reveal: "joc-rv-right",
@@ -119,7 +119,7 @@ const CATEGORIES = [
     name: "Testing",
     icon: FlaskConical,
     blurb:
-      "Confidence at every layer — unit, end-to-end, and browser automation in every pipeline.",
+      "Unit, integration, end-to-end and browser tests running in every pipeline.",
     items: ["Jest", "Cypress", "Selenium", "Playwright"],
     variant: "check",
     reveal: "joc-rv-spin",
@@ -143,7 +143,7 @@ const STATS = [
   { icon: Layers, value: "40+", label: "Technologies in the stack" },
   { icon: Gauge, value: "9", label: "Capability categories" },
   { icon: Cloud, value: "3", label: "Cloud platforms supported" },
-  { icon: BadgeCheck, value: "24/7", label: "Production support" },
+  { icon: BadgeCheck, value: "Mon–Sat", label: "Business-hours support (IST)" },
 ];
 
 function CategoryItems({ cat }) {
@@ -323,6 +323,7 @@ function Technologies() {
         title="Technology Stack | React, Node.js, Python, AWS, Azure & AI | Justonclick"
         description="The technologies Justonclick builds with: React, Next.js, Node.js, Python, .NET, React Native, Flutter, AWS, Azure, Google Cloud, Docker, Kubernetes and AI tooling."
         path="/technologies"
+        breadcrumbs={[{ name: "Technologies", path: "/technologies" }]}
       />
       {/* ---------------- Hero ---------------- */}
       <section className="joctech-hero">
@@ -338,9 +339,9 @@ function Technologies() {
                 <span className="joctech-grad-text">build with</span> and stand behind
               </h1>
               <p className="joctech-hero-text joc-reveal">
-                Every entry below is a real, production-proven capability — the same stack
-                referenced across our Services and Case Studies pages. No filler, no
-                buzzwords: tools we ship with every day.
+                The languages, frameworks, cloud platforms and tools our team delivers with,
+                grouped by discipline. It's the same stack you'll see on our Services and Case
+                Studies pages.
               </p>
               <div className="joctech-hero-actions joc-reveal">
                 <TrackedLink
@@ -423,8 +424,8 @@ function Technologies() {
               <span className="joctech-grad-text">one integrated stack</span>
             </h2>
             <p>
-              Grouped by discipline — each category below is a specified capability we
-              apply across projects, not a randomly generated list.
+              Grouped by discipline, from the interface down to infrastructure, security and
+              testing.
             </p>
           </div>
 
