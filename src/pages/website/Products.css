@@ -573,3 +573,227 @@
   font-size: 0.88rem;
   color: var(--joc-body);
 }
+
+/* ---------- product detail page ---------- */
+.jocproducts-crumbs {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 1.4rem 0 0;
+  font-size: 0.86rem;
+  color: var(--joc-body);
+}
+
+.jocproducts-crumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.jocproducts-crumbs a {
+  color: #0369a1;
+  text-decoration: none;
+}
+
+.jocproducts-crumbs a:hover {
+  text-decoration: underline;
+}
+
+.jocproducts-name {
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.jocproducts-tagline {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff !important;
+  margin-bottom: 0.6rem;
+}
+
+.jocproducts-applinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin-top: 1.4rem;
+}
+
+.jocproducts-applinks .jocproducts-applink {
+  margin-top: 0;
+}
+
+.jocproducts-morelink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.jocproducts-morelink:hover {
+  color: #fff;
+  opacity: 0.85;
+}
+
+.jocproducts-other {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  height: 100%;
+  padding: 1.4rem 1.5rem;
+  border: 1px solid var(--joc-line);
+  border-radius: var(--joc-radius);
+  background: var(--joc-surface);
+  box-shadow: var(--joc-shadow-sm);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.jocproducts-other:hover {
+  transform: translateY(-3px);
+  border-color: var(--joc-blue);
+  box-shadow: var(--joc-shadow-md);
+}
+
+.jocproducts-other strong {
+  color: var(--joc-ink);
+  font-size: 1.05rem;
+}
+
+.jocproducts-other span {
+  color: var(--joc-body);
+}
+
+.jocproducts-other em {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+  font-style: normal;
+  font-weight: 700;
+  color: #0369a1;
+}
+
+/* ---------- product cards on /products ---------- */
+.jocproducts-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--joc-line);
+  border-radius: 22px;
+  background: var(--joc-surface);
+  box-shadow: var(--joc-shadow-sm);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.jocproducts-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--joc-shadow-md);
+}
+
+.jocproducts-card-shot {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--joc-line);
+  background: var(--joc-blue-light);
+}
+
+.jocproducts-card-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.5s ease;
+}
+
+.jocproducts-card:hover .jocproducts-card-shot img {
+  transform: scale(1.03);
+}
+
+.jocproducts-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.jocproducts-card-tag {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: var(--joc-blue-light);
+  color: #0369a1;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.jocproducts-card-orange .jocproducts-card-tag {
+  background: var(--joc-orange-light);
+  color: #c2410c;
+}
+
+.jocproducts-card h2 {
+  margin: 0.9rem 0 0.3rem;
+  font-size: 1.3rem;
+}
+
+.jocproducts-card h2 a {
+  color: var(--joc-ink);
+  text-decoration: none;
+}
+
+.jocproducts-card h2 a:hover {
+  color: #0369a1;
+}
+
+.jocproducts-card-tagline {
+  font-weight: 700;
+  color: var(--joc-ink);
+  margin-bottom: 0.5rem;
+}
+
+.jocproducts-card-body > p {
+  color: var(--joc-body);
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+
+.jocproducts-card-points {
+  margin: 0 0 1.2rem;
+  padding-left: 1.1rem;
+  color: var(--joc-body);
+  font-size: 0.9rem;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.jocproducts-card-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.jocproducts-card-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #0369a1;
+  font-weight: 700;
+  font-size: 0.9rem;
+}

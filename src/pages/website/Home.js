@@ -247,7 +247,7 @@ const WORK = [
     image: hrmsShot,
     logo: hrmsLogo,
     logoSize: [194, 66],
-    to: "/products",
+    to: "/products/hrms-payroll",
     cta: "Explore the product",
   },
   ...CLIENTS.map((c) => ({
@@ -574,7 +574,7 @@ function Home() {
                     <a className="jochome-product-link" href={p.url} target="_blank" rel="noreferrer">
                       Open {p.short} <ExternalLink size={15} />
                     </a>
-                    <Link className="jochome-product-link" to={`/products#${p.id}`}>
+                    <Link className="jochome-product-link" to={`/products/${p.id}`}>
                       Details <ArrowRight size={15} />
                     </Link>
                   </div>

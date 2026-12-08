@@ -19,7 +19,7 @@ import TrackedLink from "../../components/TrackedLink";
 import { CTA_LOCATION } from "../../utils/analytics";
 import { useScrollReveal } from "../../hooks/useScrollReveal";
 import aboutHero from "../../components/assets/about-hero.jpg";
-import { ROADMAP } from "./Products";
+import { ROADMAP } from "./productsData";
 import "./About.css";
 import "./Pages.css"; // or adjust path if Page.css is elsewhere
 

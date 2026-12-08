@@ -7,6 +7,7 @@ import About from "../pages/website/About";
 import Contact from "../pages/website/Contact";
 import Services from "../pages/website/Services";
 import Products from "../pages/website/Products";
+import ProductDetail from "../pages/website/ProductDetail";
 import Technologies from "../pages/website/Technologies"; 
 import CaseStudy from "../pages/website/CaseStudy";
 import Careers from "../pages/website/Careers";
@@ -56,6 +57,14 @@ const WebsiteRoutes = () => {
         element={
           <WebsiteLayout>
             <Products />
+          </WebsiteLayout>
+        }
+      />
+        <Route
+        path="/products/:slug"
+        element={
+          <WebsiteLayout>
+            <ProductDetail />
           </WebsiteLayout>
         }
       />
