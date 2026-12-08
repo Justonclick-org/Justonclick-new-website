@@ -20,6 +20,7 @@ function productJsonLd(p) {
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "@id": `${SITE}${productPath(p)}#software`,
         name: p.name,
         description: p.summary,
         url: SITE + productPath(p),

@@ -46,7 +46,7 @@ const HRMS = {
   name: "Justonclick HRMS & Payroll",
   tagline: "One platform for people, attendance, and pay.",
   summary:
-    "Automate hiring, attendance, leave, payroll, and compliance in a single, secure platform built for Indian HR and payroll teams.",
+    "Hiring, attendance, leave, performance and payroll in one secure platform. HR works for any organization; payroll follows Indian rules (PF, ESI, PT, TDS).",
   url: "https://hrms.justonclick.in/",
   status: "In production",
   operatingSystem: "Web, Android",

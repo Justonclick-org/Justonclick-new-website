@@ -3,6 +3,7 @@
  * with a 200 status and real content, then writes sitemap.xml from the pages found.
  * Runs after copy-404.js, so build/404.html stays the plain app shell for unknown URLs.
  */
+const { execFileSync } = require("child_process");
 const fs = require("fs");
 const http = require("http");
 const path = require("path");
@@ -41,6 +42,39 @@ function startServer() {
     fs.createReadStream(target).pipe(res);
   });
   return new Promise((resolve) => server.listen(0, () => resolve(server)));
+}
+
+// Source files behind each page, so the sitemap's lastmod is the date the page's content last changed,
+// not the build date. Search engines ignore lastmod when it always says "today".
+const PAGE = "src/pages/website/";
+const ROUTE_SOURCES = [
+  [/^\/$/, ["Home.js"]],
+  [/^\/about$/, ["About.js"]],
+  [/^\/services/, ["Services.js", "servicesData.js"]],
+  [/^\/products$/, ["Products.js", "productsData.js"]],
+  [/^\/products\//, ["ProductDetail.js", "ProductBlock.js", "productsData.js"]],
+  [/^\/case-studies/, ["CaseStudy.js"]],
+  [/^\/technologies/, ["Technologies.js"]],
+  [/^\/careers/, ["Careers.js"]],
+  [/^\/contact/, ["Contact.js"]],
+  [/^\/blog$/, ["Blog.js", "blogData.js"]],
+  [/^\/blog\//, ["BlogPost.js", "blogData.js"]],
+  [/^\/(privacy-policy|terms)$/, ["Legal.js"]],
+];
+
+function lastModified(route) {
+  const today = new Date().toISOString().slice(0, 10);
+  const match = ROUTE_SOURCES.find(([re]) => re.test(route));
+  const files = match ? match[1].map((f) => PAGE + f) : [PAGE];
+  try {
+    // A page with uncommitted edits is about to go live, so it changed today.
+    const dirty = execFileSync("git", ["status", "--porcelain", "--", ...files], { encoding: "utf8" }).trim();
+    if (dirty) return today;
+    const date = execFileSync("git", ["log", "-1", "--format=%cs", "--", ...files], { encoding: "utf8" }).trim();
+    return date || today;
+  } catch {
+    return today;
+  }
 }
 
 function outputFiles(route) {
@@ -117,12 +151,11 @@ async function main() {
   await browser.close();
   server.close();
 
-  const today = new Date().toISOString().slice(0, 10);
   const sitemap = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     ...indexable.map(
-      (route) => `  <url><loc>${SITE_URL}${route}</loc><lastmod>${today}</lastmod></url>`
+      (route) => `  <url><loc>${SITE_URL}${route}</loc><lastmod>${lastModified(route)}</lastmod></url>`
     ),
     "</urlset>",
     "",

@@ -27,6 +27,8 @@
     "build": "react-scripts build && node scripts/copy-404.js && node scripts/prerender.js",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
+    "postdeploy": "node scripts/indexnow.js",
+    "indexnow": "node scripts/indexnow.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
