@@ -1,0 +1,46 @@
+# Justonclick
+
+> Justonclick is a software development company in Pune, India. It builds custom software, web and mobile apps, cloud and AI solutions for clients, delivered remotely wherever they are based, and builds and runs its own products: Justonclick HRMS & Payroll, Sprintelora and Docelora.
+
+The same team does client work and runs its own products in production. All three products use one Justonclick sign-in.
+
+Key facts:
+- Company: Justonclick, founded 2023, headquartered in Pune, Maharashtra, India. Engagements are delivered remotely, for clients wherever they are based.
+- Services: 23 software development services, from custom software and SaaS products to cloud, DevOps, AI and ML, ERP and CRM, QA testing and dedicated teams.
+- Support hours: business hours, Monday to Saturday, India Standard Time (IST).
+- Products: Justonclick HRMS & Payroll (main product), plus Sprintelora and Docelora, add-on apps on the same account.
+
+## Products
+
+- [Products overview](https://justonclick.in/products): all three products and the roadmap of planned products.
+- [Justonclick HRMS & Payroll](https://justonclick.in/products/hrms-payroll): cloud HRMS with employee records, attendance, leave, recruitment, performance and payroll, on the web and an Android app. HR modules work for any organization; payroll follows Indian rules (PF, ESI, professional tax, TDS, Form 16). Full product site with every feature and pricing: https://hrms.justonclick.in (summary for AI assistants: https://hrms.justonclick.in/llms.txt).
+- [Sprintelora](https://justonclick.in/products/sprintelora): project and sprint management: projects, epics, a ranked backlog, sprints and a live board. Sign in at https://sprintelora.justonclick.in with a Justonclick HRMS account.
+- [Docelora](https://justonclick.in/products/docelora): a knowledge base for policies, guides and team notes, organised in spaces, with version history and read-and-accept tracking. Sign in at https://docelora.justonclick.in with a Justonclick HRMS account.
+
+## Services
+
+- [All services](https://justonclick.in/services): Custom Software Development, Enterprise Software Development, Web Application Development, Mobile App Development, SaaS Product Development, UI/UX Design, API Development & Integration, Cloud Solutions, DevOps & Infrastructure Automation, AI & Machine Learning Solutions, Data Engineering & Analytics, Business Process Automation, ERP & CRM Development, HRMS Development, Procurement Solutions, E-Commerce Development, QA & Software Testing, Application Modernization, Legacy System Migration, IT Consulting, Managed IT Services, Staff Augmentation, Dedicated Development Teams.
+- [Technologies](https://justonclick.in/technologies): React, Next.js, Node.js, Python, .NET, React Native, Flutter, AWS, Azure, Google Cloud, Docker, Kubernetes and AI tooling.
+- [Case studies](https://justonclick.in/case-studies): Justonclick HRMS & Payroll, Astra Dental Clinic, Local Credit Solutions and Deva Bio Engineering: the problem, architecture, stack and results.
+
+## Guides
+
+- [Blog](https://justonclick.in/blog): payroll, statutory compliance and attendance guides from the team that builds Justonclick HRMS.
+- [Payroll and statutory compliance without the month-end scramble](https://justonclick.in/blog/payroll-and-statutory-compliance-without-the-month-end-scramble)
+- [Attendance you can trust: geo-fencing, face verification and approvals](https://justonclick.in/blog/attendance-you-can-trust-geo-fencing-face-verification-and-approvals)
+
+## More
+
+- [Home](https://justonclick.in/)
+- [About](https://justonclick.in/about)
+- [Careers](https://justonclick.in/careers)
+- [Contact](https://justonclick.in/contact): project enquiries and product demos.
+- [Privacy Policy](https://justonclick.in/privacy-policy)
+- [Terms](https://justonclick.in/terms)
+
+## Contact
+
+- Company: Justonclick, Samarth Colony, Vishal Nagar, Pimple Nilakh, Pune, Maharashtra 411027, India
+- Email: info@justonclick.in
+- Phone: +91 97634 93333
+- LinkedIn: https://www.linkedin.com/company/145173940/
