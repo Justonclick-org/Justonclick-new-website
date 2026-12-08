@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.933f013e.css",
-    "main.js": "/static/js/main.eea15ed6.js",
+    "main.css": "/static/css/main.2fc17207.css",
+    "main.js": "/static/js/main.80e65695.js",
     "static/js/453.2bb32486.chunk.js": "/static/js/453.2bb32486.chunk.js",
     "static/media/about-hero.jpg": "/static/media/about-hero.fee0deba1630411bdd26.jpg",
     "static/media/deva-bio-site.jpg": "/static/media/deva-bio-site.cd3b470c9326294d0fc4.jpg",
@@ -25,12 +25,12 @@
     "static/media/hrms-logo.svg": "/static/media/hrms-logo.9b0fa950bf9027922e34c6b9f3981535.svg",
     "index.html": "/index.html",
     "static/media/deva-bio-logo.svg": "/static/media/deva-bio-logo.f2224a944edd507f87618d05c0d5df36.svg",
-    "main.933f013e.css.map": "/static/css/main.933f013e.css.map",
-    "main.eea15ed6.js.map": "/static/js/main.eea15ed6.js.map",
+    "main.2fc17207.css.map": "/static/css/main.2fc17207.css.map",
+    "main.80e65695.js.map": "/static/js/main.80e65695.js.map",
     "453.2bb32486.chunk.js.map": "/static/js/453.2bb32486.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.933f013e.css",
-    "static/js/main.eea15ed6.js"
+    "static/css/main.2fc17207.css",
+    "static/js/main.80e65695.js"
   ]
 }
